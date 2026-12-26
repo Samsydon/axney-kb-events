@@ -19,7 +19,7 @@ ariakit-composite-picker-v1, interaction-delight-v1, gallery-strip-embla,
 person-identity-card-v1, service-image-stack-v1, mantine-range-date-v1. -->
 <style data-ax-defaults="v1">
 :root{
-/* spacing/grid: spacing-grid-v1 (P0-29) */
+ 
 --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:20px;--s6:24px;--s8:32px;--s10:40px;--s12:48px;--s16:64px;
 --gutter:16px;--card-pad:20px;--grid-gap:12px;--section-y:32px;--measure:72rem;
 /* colour roles: sampled brand 60:30:10, OKLCH, dark ash/gray; values re-skinned per client */
@@ -72,7 +72,7 @@ h1,h2,h3{font-family:var(--font-display);line-height:var(--lh-tight);margin:0}
  padding-inline:var(--gutter);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);z-index:60}
 .ax-header button,.ax-header a{white-space:nowrap;min-height:var(--tap)}
 .ax-footer{padding:var(--section-y) var(--gutter) max(148px,calc(var(--chrome-stack-h) + 32px))}
-/* pills/dock/menu: floating-chrome-v1 geometry, mandatory stack (P0-03/04/06/07/17/19) */
+ 
 .ax-section-pill{position:fixed;left:12px;bottom:14px;height:36px;padding:0 12px;border-radius:var(--r-pill);
  display:flex;align-items:center;gap:8px;background:var(--ink);color:var(--bg);z-index:50}
 .ax-powered-pill{position:fixed;right:12px;bottom:14px;height:36px;min-width:148px;padding:0 14px;
@@ -580,7 +580,7 @@ button:active,[role="button"]:active,a[class*="btn"]:active,a[class*="cta"]:acti
   button:hover,[role="button"]:hover,a[class*="btn"]:hover,a[class*="cta"]:hover{transform:translateX(-1px)}
   button:hover:active,[role="button"]:hover:active,a[class*="btn"]:hover:active,a[class*="cta"]:hover:active{transform:scale(.96,.93)}
 }
-/* 2 Staggering: load/user-triggered only, never scroll entrances (CR-88 stands) */
+ 
 [data-ax-stagger]>*{--ax-i:0}
 [data-ax-stagger].ax-play>*:not(dialog){animation:ax-stagger-in 380ms var(--ax-ease-out) backwards;animation-delay:calc(var(--ax-i)*45ms)}
 @keyframes ax-stagger-in{from{opacity:.001;transform:translateY(8px) scale(.98)}to{opacity:1;transform:none}}
@@ -791,8 +791,7 @@ footer{padding-bottom:max(168px,calc(140px + env(safe-area-inset-bottom)))!impor
 #ax-confetti{position:absolute!important;inset:0;z-index:0!important;pointer-events:none}.ax-ticket-card{position:relative;z-index:1}
 body.kb-dock-hide .bottom-bar{opacity:0!important;visibility:hidden!important;pointer-events:none!important;transform:translateY(14px)!important}
 
-/* Gemini 22 Dec 2026 fixes: single bottom action, ticket check/dark,
-   authority fit, reviews single column, footer clearance, ghost, margins */
+ 
 .bottom-bar{grid-template-columns:1fr!important;border:0!important;outline:0!important}
 .bottom-bar .dock-main{border:0!important;outline:0!important;min-height:48px;font-size:.95rem}
 .ax-check circle{fill:#1e7d46!important;stroke:#1e7d46!important;stroke-dasharray:none!important;stroke-dashoffset:0!important;animation:none!important}
@@ -816,7 +815,7 @@ html[data-theme="dark"] .ax-ticket-actions .ax-primary{background:#1e7d46;color:
  .proof-wall .rev blockquote{overflow-wrap:normal;word-break:normal;hyphens:none}
 }
 footer{padding-bottom:max(214px,calc(186px + env(safe-area-inset-bottom)))!important}
-body{padding-bottom:0!important} /* clearance inside footer: no cream band below dark footer (Gemini P2 22 Dec) */
+body{padding-bottom:0!important}  
 .kb-ghost{background:linear-gradient(100deg,rgba(94,42,60,.36),rgba(94,42,60,.14),rgba(94,42,60,.36));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 html[data-theme="dark"] .kb-ghost{background:linear-gradient(100deg,rgba(224,167,189,.30),rgba(255,255,255,.42),rgba(224,167,189,.30));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 section,[id]{scroll-margin-top:128px}
@@ -851,7 +850,7 @@ body.dock-suppressed .bottom-bar{opacity:0!important;transform:translateY(18px)!
 }
 </style>
 <style id="kb-mobile-measure-stepper">
-/* mobile measure: body class contains pill, astryx :where([class*=pill]) must never pad body */
+ 
 html,body,main,section{padding-inline:0!important}
 @media(max-width:767px){
  .wrap{padding-left:16px;padding-right:16px}
